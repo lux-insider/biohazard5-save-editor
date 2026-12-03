@@ -92,6 +92,27 @@ e o save do jogo sem atualização.
   dourada da tela Organize sobe, com a animação do jogo, na linha sob o mouse
   enquanto ela ainda pode subir e no slot da arma.
 
+### Correções depois do lançamento
+As correções entram na própria 1.1.0 (o download da release é atualizado).
+
+- **03/12 — Slots no tamanho do jogo:** na aba Personagens, os slots do
+  Chris e da Sheva ficam do tamanho do inventário do jogo em 720p, com os
+  ícones de 64 px na mesma posição e com a mesma nitidez do console. O quadro
+  da arma equipada e o brilho do slot escolhido ficam encaixados na borda de
+  cada casa. Sai a placa com o nome do item embaixo dos slots.
+- **03/12 — Baú sem moldura:** na aba Inventário saem a moldura ARCHIVE e o
+  fundo escuro; ficam só as casas, com o cursor roxo.
+- **03/12 — Combinar como o jogo:** arrastar uma erva verde em cima de outra
+  verde (ou uma vermelha em cima de uma verde) no mesmo personagem combina as
+  duas, como no jogo; antes o editor tentava juntar e não fazia nada. Itens
+  iguais só se juntam ao combinar quando o jogo deixa: granadas, ovos e
+  munição.
+- **03/12 — Arco longo e Gatling com quantidade fixa:** como os coletes e o
+  bastão de choque, o editor grava 1 (a quantidade com que o jogo dá essas
+  armas) e não deixa mudar; a tela continua mostrando ∞.
+- **03/12 — Janela fixa:** a janela abre sempre em 1280 x 880, sem
+  redimensionar nem maximizar.
+
 ---
 
 ## 1.0.0 — 2026-10-19
