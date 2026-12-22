@@ -83,6 +83,7 @@ descrição e os **174 ícones originais** do RE5 e das DLCs.
 | ![Munição infinita](docs/prints/desbloqueios-municao.jpg) | ![Figuras na aba Desbloqueios](docs/prints/desbloqueios-figuras.jpg) |
 | ![Save de PC (Steam)](docs/prints/pc-steam.jpg) | ![Tesouros](docs/prints/tesouros.jpg) |
 | ![Melhorias das armas](docs/prints/melhorias.jpg) | ![Loja na aba Desbloqueios](docs/prints/desbloqueios-loja.jpg) |
+| ![Menu de idiomas](docs/prints/idiomas.jpg) | ![Editor em inglês](docs/prints/personagens-ingles.jpg) |
 
 As capturas usam saves reais do Xbox 360 e da Steam, com o perfil, os IDs e a
 pasta do pendrive desfocados.
