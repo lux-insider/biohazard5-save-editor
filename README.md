@@ -9,7 +9,8 @@
 ![BIOHAZARD 5 SAVE EDITOR](docs/prints/banner.jpg)
 
 Editor de save do **Resident Evil 5** para **Xbox 360** e **PC (Steam)**, em
-português, com o visual do próprio jogo. Programa nativo para Windows e
+português, inglês, francês, alemão, italiano e espanhol, com o visual do
+próprio jogo. Programa nativo para Windows e
 Linux, escrito em Rust com interface em Slint: não usa navegador, WebView
 nem instalador.
 
@@ -35,6 +36,7 @@ nem instalador.
 |---|:---:|:---:|
 | Gold / Money e Exchange Points | ✓ | ✓ |
 | Data do save | ✓ | ✓ |
+| Editor em seis idiomas (menu Idioma) | ✓ | ✓ |
 | Roupas, filtros de tela, munição infinita, arquivos e Figuras | ✓ | ✓ |
 | Figuras extras (as 10 do menu Extra Figures) | — | ✓ |
 | Slots do Chris e da Sheva | ✓ | ✓ |
@@ -176,7 +178,7 @@ compartilhe.
 
 ## Validação
 
-- **46 testes automáticos**, cobrindo checksum das
+- **99 testes automáticos**, cobrindo checksum das
   duas plataformas, hashes e assinatura do pacote, recusa de arquivos
   inválidos, gravação segura, catálogo de itens e textos.
 - **Validado no console:** saves editados e reassinados carregam normalmente

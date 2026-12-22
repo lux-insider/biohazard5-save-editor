@@ -5,6 +5,31 @@ mais antiga. As versões seguem o [Versionamento Semântico](https://semver.org/
 
 ---
 
+## 1.2.0 — 2026-12-22
+
+O editor em seis idiomas e a tela inicial mais nítida.
+
+- **Idiomas:** o editor agora fala português, inglês, francês, alemão,
+  italiano e espanhol. O idioma se escolhe no menu Idioma, troca na hora
+  (mesmo com um save aberto) e fica guardado; na primeira vez, o editor abre
+  no idioma do sistema, ou em inglês se o idioma do sistema não for um dos
+  seis. Fora do português, os nomes e descrições dos itens e os nomes de
+  roupas, filtros, arquivos e figuras são os textos oficiais do jogo naquele
+  idioma (`ferramentas/idiomas_jogo.py` tira os dos itens da tabela de itens
+  e do mes_item do jogo). Os textos do próprio editor ficam em `lang/`, um
+  `.po` por idioma, mantidos por `ferramentas/idiomas.py`.
+- **Tela inicial na Noto Sans Mono:** o menu e os textos de ajuda da tela
+  inicial (antes de abrir um save) saem da máquina de escrever do jogo, que
+  serrilhava, para a Noto Sans Mono do resto do editor. "ESCOLHER ARQUIVO"
+  continua na serifada do jogo.
+- **Tela inicial sem serrilhado:** a imagem de título do jogo (1280 x 720)
+  cobre a janela ampliada, e o Slint amplia sem filtro, o que serrilhava o
+  logo BIOHAZARD; agora ela tem cópias já ampliadas com filtro para 100%,
+  125% e 150%. O brilho de "ESCOLHER ARQUIVO" e as setas também ganham
+  cópias em cada escala.
+
+---
+
 ## 1.1.0 — 2026-11-26
 
 Personagens e Inventário no visual do jogo, menos cliques, Loja arma por arma
