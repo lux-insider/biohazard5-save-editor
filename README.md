@@ -38,7 +38,9 @@ nem instalador.
 | Data do save | ✓ | ✓ |
 | Editor em seis idiomas (menu Idioma) | ✓ | ✓ |
 | Roupas, filtros de tela, munição infinita, arquivos e Figuras | ✓ | ✓ |
-| Figuras extras (as 10 do menu Extra Figures) | — | ✓ |
+| Figuras extras (menu Extra Figures) | só as 7 a 10, com a DLC | ✓ (as 10) |
+| Roupa em uso do Chris e da Sheva | ✓ (as quatro de DLC, com a DLC) | — |
+| Munição infinita na Px4 e nas Samurai Edge do Wesker e do Barry (esta com a DLC) | ✓ (com a TU5) | — |
 | Slots do Chris e da Sheva | ✓ | ✓ |
 | Melhorias das 18 armas, até o limite de cada uma | ✓ | ✓ |
 | Arma equipada (a marca E) do Chris e da Sheva | ✓ | ✓ |
@@ -56,9 +58,9 @@ nem instalador.
 | Aba | O que oferece |
 |---|---|
 | **Save** | Faixa com o logo do jogo, Chris e Sheva da arte do The Mercenaries ao fundo, nome do save, Gold, Exchange Points, data, perfil com gamertag, pasta correta no pendrive e o estado da integridade (checksum, hashes e assinatura). |
-| **Desbloqueios** | Roupas do Chris e da Sheva, filtros de tela, munição infinita das 19 armas (com o ícone de cada uma), os 12 arquivos da Biblioteca, as 46 Figuras e, no PC, as 10 Figuras extras. A lista **Loja** mostra as 23 armas da loja do jogo (com as especiais), com o ícone, o preço em ₦ e quando o jogo libera cada uma, para pôr à venda arma por arma. |
-| **Personagens** | Os 9 slots do Chris e da Sheva, os dois à vista, no visual do inventário do jogo, cada um centrado embaixo do retrato. O Arco longo fica só com a Sheva e a Metralhadora giratória só com o Chris. Arrastar e soltar move, junta, combina (ervas, munição na arma dela) ou troca, inclusive entre o Chris e a Sheva, com as regras do jogo; clique direito tem os atalhos (Encher, Equipar, Dar, Mandar para o baú, Esvaziar); a roda do mouse muda a quantidade; Delete esvazia e Ctrl+Z volta o último passo. No painel, as armas vêm por tipo (Pistola, Metralhadora, Escopeta, Fuzil, Magnum, Lançadores, Granada, Especial), todas à vista, e clicar no item já o põe no slot, com a quantidade com que o jogo dá o item (na arma, o pente cheio). Melhorias de cada arma, com a seta dourada do jogo subindo na linha sob o mouse e no slot; ao melhorar a capacidade, a quantidade sobe para o pente cheio do novo nível. A Px4 e as duas Samurai Edge (a do Wesker e a do Barry) entram com o pente cheio da ficha do jogo (25, 15 e 30). |
-| **Inventário** | O baú com as casas e o cursor do jogo, com o número numa faixa embaixo de cada ícone (branco, verde no limite e o ∞ verde), todos os espaços à vista, com as abas Inventário (com filtro por categoria) e Tesouros (com "Colocar todos"; no painel, Objetos e Gemas). Arrastar e soltar, clique direito (Para o Chris, Para a Sheva, Encher, Esvaziar), roda do mouse, Delete e Ctrl+Z, como na aba Personagens. Do baú para o slot, o item leva no máximo o limite do jogo e o resto fica no baú. |
+| **Desbloqueios** | Roupas do Chris e da Sheva e filtros de tela, com as imagens do jogo, munição infinita das 19 armas (com o ícone de cada uma), os 12 arquivos da Biblioteca, as 46 Figuras e as Figuras extras (as 10 no PC; no Xbox 360, as 7 a 10, com a DLC). No Xbox 360, também a roupa em uso do Chris e da Sheva e a munição infinita da Px4 e das Samurai Edge. A lista **Loja** mostra as 23 armas da loja do jogo (com as especiais), com o ícone, o preço em ₦ e quando o jogo libera cada uma, para pôr à venda arma por arma. |
+| **Personagens** | Os 9 slots do Chris e da Sheva, os dois à vista, no visual do inventário do jogo, cada um centrado embaixo do retrato. O Arco longo fica só com a Sheva e a Metralhadora giratória só com o Chris. Arrastar e soltar move, junta, combina (ervas, munição na arma dela) ou troca, inclusive entre o Chris e a Sheva, com as regras do jogo; clique direito tem os atalhos (Encher, Equipar, Dar, Mandar para o baú, Esvaziar); a roda do mouse muda a quantidade; Delete esvazia e Ctrl+Z volta o último passo. Com o slot escolhido, é só digitar a quantidade; o painel lembra o último slot ao trocar de aba. No painel, as armas vêm por tipo (Pistola, Metralhadora, Escopeta, Fuzil, Magnum, Lançadores, Granada, Especial), todas à vista, e clicar no item já o põe no slot, com a quantidade com que o jogo dá o item (na arma, o pente cheio). Melhorias de cada arma, com a seta dourada do jogo subindo na linha sob o mouse e no slot; ao melhorar a capacidade, a quantidade sobe para o pente cheio do novo nível. A Px4 e as duas Samurai Edge (a do Wesker e a do Barry) entram com o pente cheio da ficha do jogo (25, 15 e 30). |
+| **Inventário** | O baú com as casas e o cursor do jogo, com o número numa faixa embaixo de cada ícone (branco, verde no limite e o ∞ verde), todos os espaços à vista, com as abas Inventário (com filtro por categoria) e Tesouros (com "Colocar todos"; no painel, Objetos e Gemas). Arrastar e soltar, clique direito (Para o Chris, Para a Sheva, Encher, Esvaziar), roda do mouse, Delete e Ctrl+Z, como na aba Personagens. O painel acompanha a aba e lembra o último espaço de cada uma. Do baú para o slot, o item leva no máximo o limite do jogo e o resto fica no baú. |
 
 O catálogo cobre os **407 registros de item** do jogo, com nome oficial,
 descrição e os **174 ícones originais** do RE5 e das DLCs.
@@ -85,8 +87,8 @@ descrição e os **174 ícones originais** do RE5 e das DLCs.
 | ![Melhorias das armas](docs/prints/melhorias.jpg) | ![Loja na aba Desbloqueios](docs/prints/desbloqueios-loja.jpg) |
 | ![Menu de idiomas](docs/prints/idiomas.jpg) | ![Editor em inglês](docs/prints/personagens-ingles.jpg) |
 
-As capturas usam saves reais do Xbox 360 e da Steam, com o perfil, os IDs e a
-pasta do pendrive desfocados.
+As capturas usam saves reais do Xbox 360 e da Steam, com o perfil e os IDs
+trocados por zeros.
 
 ---
 
@@ -179,7 +181,7 @@ compartilhe.
 
 ## Validação
 
-- **99 testes automáticos**, cobrindo checksum das
+- **Testes automáticos**, cobrindo checksum das
   duas plataformas, hashes e assinatura do pacote, recusa de arquivos
   inválidos, gravação segura, catálogo de itens e textos.
 - **Validado no console:** saves editados e reassinados carregam normalmente

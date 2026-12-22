@@ -5,6 +5,52 @@ mais antiga. As versões seguem o [Versionamento Semântico](https://semver.org/
 
 ---
 
+## 1.3.0 — 2026-12-22
+
+Roupas e Figuras extras das DLCs no Xbox 360, e roupas e filtros com as imagens
+do jogo.
+
+- **Itens de DLC no Xbox 360:** a aba Desbloqueios ganhou, no save do Xbox, as
+  Figuras extras 7 a 10 e a roupa em uso do Chris e da Sheva, com as quatro
+  das DLCs. O editor lê no save as marcas dos pacotes que já estiveram
+  instalados e só libera o que é de cada um; sem a marca, ou sem a TU5, a opção
+  fica apagada, com o aviso do que falta. As figuras e as roupas Warrior e
+  Business foram testadas no console, com a DLC instalada.
+- **Roupas como no jogo:** as listas do Chris e da Sheva mostram cada roupa com
+  a imagem da tela COSTUME SELECT. No Xbox 360, a mesma tela escolhe a roupa em
+  uso; usar uma roupa do jogo base já a libera, e bloquear a que está em uso
+  volta para a BSAA.
+- **Filtros com imagem:** os quatro filtros aparecem com as imagens da tela
+  FILTER SELECT do jogo.
+- **Seletor do jogo:** a mancha vermelha da opção escolhida passa a ter o
+  recorte, o tamanho (300 x 32) e o vermelho escuro dos layouts do jogo, e pulsa
+  como nele. Antes o vermelho era mais claro e, nas listas, a mancha era a das
+  linhas largas, esticada.
+- **Munição infinita em mais três pistolas (Xbox 360):** Px4, Samurai Edge do
+  Wesker e, com a DLC, a do Barry, que o jogo não tem na lista dele, entram na
+  lista Munição infinita, com o ícone. Vale para a arma que está com o Chris ou
+  a Sheva. O ∞ foi testado no console: continua depois de reiniciar e de um
+  capítulo para o outro.
+- **Slots como no inventário da partida:** o brilho do cursor fica embaixo do
+  ícone, do número e do E, os slots 2, 4, 6 e 8 mostram as setas do jogo e a
+  arte tem a largura inteira.
+- **Figuras com imagem:** as Figuras e as Figuras extras aparecem com as
+  cápsulas do menu do jogo; a que está bloqueada fica apagada.
+- **Painel EDITAR SLOT:** acompanha a aba. Cada uma (Personagens, Inventário e
+  Tesouros) lembra o espaço escolhido e, na primeira vez, já abre no primeiro
+  com item. A quantidade entra enquanto se digita, também direto no slot, sem
+  clicar no campo; o botão APLICAR saiu.
+- **Aba Save:** Chris e Sheva da tela COSTUME SELECT no lugar da arte antiga,
+  clara demais.
+- **Regras do jogo ao mexer nos itens:** arma nova entra com o pente cheio, como
+  na compra (a Ithaca com 6 e a M3 com 5; antes, 5 e 4); cartucho de outro tipo
+  troca o tipo do lança-granadas; o baú junta até 999 por espaço e não empilha
+  coletes. Digitar a quantidade continua valendo até 32.767.
+- **Correção:** ao trocar de idioma com um save do Xbox aberto, o nome da chave
+  no rodapé também muda.
+- **Correção:** Warrior e Business, que vêm do pacote da DLC, deixam de poder
+  ser marcadas na lista de roupas compradas do Xbox.
+
 ## 1.2.0 — 2026-12-22
 
 O editor em seis idiomas e a tela inicial mais nítida.
