@@ -49,7 +49,6 @@ nem instalador.
 | Tesouros do baú | ✓ os 50 do jogo | ✓ os 50 do jogo |
 | Perfil (XUID), Device ID e gamertag | ✓ | — |
 | Save do jogo sem atualização (disco, sem a TU5) | ✓ | — |
-| Nome do save no dashboard | ✓ | — |
 | Steam ID | — | ✓ |
 | Assinatura do pacote | ✓ automática | não se aplica |
 
@@ -57,7 +56,7 @@ nem instalador.
 
 | Aba | O que oferece |
 |---|---|
-| **Save** | Faixa com o logo do jogo, Chris e Sheva da arte do The Mercenaries ao fundo, nome do save, Gold, Exchange Points, data, perfil com gamertag, pasta correta no pendrive e o estado da integridade (checksum, hashes e assinatura). |
+| **Save** | Faixa com o logo do jogo, Chris e Sheva da tela COSTUME SELECT ao fundo, nome do save, Gold, Exchange Points, data, perfil com gamertag, pasta correta no pendrive e o estado da integridade (checksum, hashes e assinatura). |
 | **Desbloqueios** | Roupas do Chris e da Sheva e filtros de tela, com as imagens do jogo, munição infinita das 19 armas (com o ícone de cada uma), os 12 arquivos da Biblioteca, as 46 Figuras e as Figuras extras (as 10 no PC; no Xbox 360, as 7 a 10, com a DLC). No Xbox 360, também a roupa em uso do Chris e da Sheva e a munição infinita da Px4 e das Samurai Edge. A lista **Loja** mostra as 23 armas da loja do jogo (com as especiais), com o ícone, o preço em ₦ e quando o jogo libera cada uma, para pôr à venda arma por arma. |
 | **Personagens** | Os 9 slots do Chris e da Sheva, os dois à vista, no visual do inventário do jogo, cada um centrado embaixo do retrato. O Arco longo fica só com a Sheva e a Metralhadora giratória só com o Chris. Arrastar e soltar move, junta, combina (ervas, munição na arma dela) ou troca, inclusive entre o Chris e a Sheva, com as regras do jogo; clique direito tem os atalhos (Encher, Equipar, Dar, Mandar para o baú, Esvaziar); a roda do mouse muda a quantidade; Delete esvazia e Ctrl+Z volta o último passo. Com o slot escolhido, é só digitar a quantidade; o painel lembra o último slot ao trocar de aba. No painel, as armas vêm por tipo (Pistola, Metralhadora, Escopeta, Fuzil, Magnum, Lançadores, Granada, Especial), todas à vista, e clicar no item já o põe no slot, com a quantidade com que o jogo dá o item (na arma, o pente cheio). Melhorias de cada arma, com a seta dourada do jogo subindo na linha sob o mouse e no slot; ao melhorar a capacidade, a quantidade sobe para o pente cheio do novo nível. A Px4 e as duas Samurai Edge (a do Wesker e a do Barry) entram com o pente cheio da ficha do jogo (25, 15 e 30). |
 | **Inventário** | O baú com as casas e o cursor do jogo, com o número numa faixa embaixo de cada ícone (branco, verde no limite e o ∞ verde), todos os espaços à vista, com as abas Inventário (com filtro por categoria) e Tesouros (com "Colocar todos"; no painel, Objetos e Gemas). Arrastar e soltar, clique direito (Para o Chris, Para a Sheva, Encher, Esvaziar), roda do mouse, Delete e Ctrl+Z, como na aba Personagens. O painel acompanha a aba e lembra o último espaço de cada uma. Do baú para o slot, o item leva no máximo o limite do jogo e o resto fica no baú. |
@@ -144,9 +143,7 @@ O save do Xbox 360 é um pacote assinado. O editor sempre grava o pacote
 assinado e pronto para o console, escolhendo a chave nesta ordem:
 
 1. `console/kv.bin` ao lado do programa (o keyvault do seu console);
-2. o keyvault embutido, numa compilação pessoal GOLD (ver
-   [Compilação](#versão-gold-uso-pessoal));
-3. a **chave interna** do programa, sempre disponível.
+2. a **chave interna** do programa, sempre disponível.
 
 O `kv.bin` é **opcional**. Ele é a identidade do seu console: não
 compartilhe.
@@ -170,20 +167,14 @@ compartilhe.
 - **Validação na abertura:** só aceita saves do Resident Evil 5 (Title ID
   `434307D4`) em pacotes CON; outros arquivos recebem uma mensagem clara.
 - **Edições restritas ao que o jogo aceita:** cada slot oferece só itens
-  válidos; itens que travam o jogo (chaves das fases) não são oferecidos, e o
-  conteúdo de DLC é só para consulta.
+  válidos; itens que travam o jogo (chaves das fases) não são oferecidos.
 - **Privacidade:** o perfil do Xbox é apenas lido; o editor guarda somente a
   gamertag associada ao XUID.
-- **Compilação endurecida:** nenhum `unsafe` no código do editor, checagem de
-  estouro de inteiros e RELRO completo no Linux.
 
 ---
 
 ## Validação
 
-- **Testes automáticos**, cobrindo checksum das
-  duas plataformas, hashes e assinatura do pacote, recusa de arquivos
-  inválidos, gravação segura, catálogo de itens e textos.
 - **Validado no console:** saves editados e reassinados carregam normalmente
   no Xbox 360, com os itens no jogo.
 - **Validado no PC:** num save real da Steam, os valores editados aparecem no
@@ -203,8 +194,7 @@ com um modelo para cada caso. Para falhas de segurança, veja o
 
 ## Licença
 
-Freeware de código fechado: o programa é gratuito para uso pessoal, e o
-código-fonte não é distribuído. Os termos estão no [LICENSE](LICENSE).
+Freeware: o programa é gratuito para uso pessoal. Os termos estão no [LICENSE](LICENSE).
 
 O programa usa bibliotecas de código aberto; os avisos de licença delas vão
 junto do programa, no arquivo `AVISOS-DE-TERCEIROS.txt`.
