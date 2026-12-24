@@ -6,7 +6,7 @@
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 ![Rust](https://img.shields.io/badge/feito%20em-Rust-orange)
 
-![BIOHAZARD 5 SAVE EDITOR](docs/prints/banner.jpg)
+![BIOHAZARD 5 SAVE EDITOR](docs/prints/banner.png)
 
 Editor de save do **Resident Evil 5** para **Xbox 360** e **PC (Steam)**, em
 português, inglês, francês, alemão, italiano e espanhol, com o visual do
